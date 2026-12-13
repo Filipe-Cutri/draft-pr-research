@@ -1,4 +1,4 @@
-# draft-pr-lab
+# draft-pr-research
 
 Replication package for a study of how **GitHub Draft Pull Requests** change the
 CI/CD build-minute consumption of a repository.
